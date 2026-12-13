@@ -1,0 +1,12 @@
+# 服务配置
+# 模型服务地址（任务一中的回归模型容器）
+model_server_url: "http://101.43.95.32:8001/price_predict/predict"
+
+# 请求模型服务的超时时间（秒）
+model_timeout_seconds: 10
+
+# 历史记录持久化文件
+history_file: "data/history.json"
+
+# 单条历史记录的最大保存数量
+history_max_size: 200

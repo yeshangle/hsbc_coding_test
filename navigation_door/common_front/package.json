@@ -1,0 +1,32 @@
+{
+  "name": "@portal/shared",
+  "version": "1.0.0",
+  "private": true,
+  "description": "房产门户共享包（布局/导航/设计系统/API 客户端）+ 门户首页应用（:3002）",
+  "exports": {
+    "./ui": "./src/components/ui.tsx",
+    "./nav": "./src/components/SiteNav.tsx",
+    "./api": "./src/lib/api.ts",
+    "./types": "./src/lib/types.ts",
+    "./styles/globals.css": "./src/styles/globals.css"
+  },
+  "scripts": {
+    "dev": "next dev -p 3002",
+    "build": "next build",
+    "start": "next start -p 3002"
+  },
+  "dependencies": {
+    "next": "^15.1.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/react": "^19.0.4",
+    "@types/react-dom": "^19.0.2",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3"
+  }
+}

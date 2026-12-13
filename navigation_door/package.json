@@ -1,0 +1,19 @@
+{
+  "name": "property-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "房产智能门户：估算器前端 + 市场分析前端 + 共享包（npm workspaces）",
+  "workspaces": [
+    "common_front",
+    "property_value_estimator/front",
+    "property_market_analysis/fronted"
+  ],
+  "scripts": {
+    "dev:estimator": "npm run dev --workspace @portal/estimator-front",
+    "dev:analysis": "npm run dev --workspace @portal/analysis-front",
+    "dev:portal": "npm run dev --workspace @portal/shared",
+    "build:estimator": "npm run build --workspace @portal/estimator-front",
+    "build:analysis": "npm run build --workspace @portal/analysis-front",
+    "build:portal": "npm run build --workspace @portal/shared"
+  }
+}

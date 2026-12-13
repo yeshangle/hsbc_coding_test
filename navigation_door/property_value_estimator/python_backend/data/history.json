@@ -1,0 +1,291 @@
+[
+  {
+    "id": "82febdf79f19",
+    "features": {
+      "square_footage": 2200.0,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "year_built": 2008,
+      "lot_size": 9600.0,
+      "distance_to_city_center": 7.0,
+      "school_rating": 8.8
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T07:06:40.341146Z",
+    "label": null
+  },
+  {
+    "id": "0804050aedeb",
+    "features": {
+      "square_footage": 2200.0,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "year_built": 2008,
+      "lot_size": 9600.0,
+      "distance_to_city_center": 7.0,
+      "school_rating": 8.8
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T07:07:48.611648Z",
+    "label": null
+  },
+  {
+    "id": "e700fbbb0131",
+    "features": {
+      "square_footage": 1500.0,
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "year_built": 1995,
+      "lot_size": 6000.0,
+      "distance_to_city_center": 12.0,
+      "school_rating": 7.0
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T07:07:48.650543Z",
+    "label": null
+  },
+  {
+    "id": "348fafb3cac4",
+    "features": {
+      "square_footage": 3200.0,
+      "bedrooms": 5,
+      "bathrooms": 3.5,
+      "year_built": 2018,
+      "lot_size": 12000.0,
+      "distance_to_city_center": 3.0,
+      "school_rating": 9.2
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T07:07:48.650543Z",
+    "label": null
+  },
+  {
+    "id": "0f726be86f8d",
+    "features": {
+      "square_footage": 2200.0,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "year_built": 2008,
+      "lot_size": 9600.0,
+      "distance_to_city_center": 7.0,
+      "school_rating": 8.8
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T07:35:37.099409Z",
+    "label": null
+  },
+  {
+    "id": "9137367fa6d4",
+    "features": {
+      "square_footage": 1500.0,
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "year_built": 1995,
+      "lot_size": 6000.0,
+      "distance_to_city_center": 12.0,
+      "school_rating": 7.0
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T07:35:37.196107Z",
+    "label": null
+  },
+  {
+    "id": "e49cb09a9a73",
+    "features": {
+      "square_footage": 3200.0,
+      "bedrooms": 5,
+      "bathrooms": 3.5,
+      "year_built": 2018,
+      "lot_size": 12000.0,
+      "distance_to_city_center": 3.0,
+      "school_rating": 9.2
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T07:35:37.196107Z",
+    "label": null
+  },
+  {
+    "id": "f4b62fab9b24",
+    "features": {
+      "square_footage": 2200.0,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "year_built": 2008,
+      "lot_size": 9600.0,
+      "distance_to_city_center": 7.0,
+      "school_rating": 8.8
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T08:54:19.627498Z",
+    "label": null
+  },
+  {
+    "id": "f175cd24c865",
+    "features": {
+      "square_footage": 1500.0,
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "year_built": 1995,
+      "lot_size": 6000.0,
+      "distance_to_city_center": 12.0,
+      "school_rating": 7.0
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T08:54:19.692429Z",
+    "label": null
+  },
+  {
+    "id": "50500b76bdbd",
+    "features": {
+      "square_footage": 3200.0,
+      "bedrooms": 5,
+      "bathrooms": 3.5,
+      "year_built": 2018,
+      "lot_size": 12000.0,
+      "distance_to_city_center": 3.0,
+      "school_rating": 9.2
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T08:54:19.692429Z",
+    "label": null
+  },
+  {
+    "id": "cb36458c7ec9",
+    "features": {
+      "square_footage": 2200.0,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "year_built": 2008,
+      "lot_size": 9600.0,
+      "distance_to_city_center": 7.0,
+      "school_rating": 8.8
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T08:56:36.525625Z",
+    "label": null
+  },
+  {
+    "id": "22201bfb4fc4",
+    "features": {
+      "square_footage": 1500.0,
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "year_built": 1995,
+      "lot_size": 6000.0,
+      "distance_to_city_center": 12.0,
+      "school_rating": 7.0
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T08:56:36.559245Z",
+    "label": null
+  },
+  {
+    "id": "0b59b79d3f72",
+    "features": {
+      "square_footage": 3200.0,
+      "bedrooms": 5,
+      "bathrooms": 3.5,
+      "year_built": 2018,
+      "lot_size": 12000.0,
+      "distance_to_city_center": 3.0,
+      "school_rating": 9.2
+    },
+    "predicted_price": 487500.0,
+    "currency": "USD",
+    "model_version": "mock-v1",
+    "created_at": "2026-12-13T08:56:36.559245Z",
+    "label": null
+  },
+  {
+    "id": "321fc9e3a592",
+    "features": {
+      "square_footage": 2200.0,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "year_built": 2008,
+      "lot_size": 9600.0,
+      "distance_to_city_center": 7.0,
+      "school_rating": 8.8
+    },
+    "predicted_price": 360898.08,
+    "currency": "USD",
+    "model_version": null,
+    "created_at": "2026-12-13T11:14:22.062410Z",
+    "label": null
+  },
+  {
+    "id": "4d2f3ae72c33",
+    "features": {
+      "square_footage": 2200.0,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "year_built": 2008,
+      "lot_size": 9600.0,
+      "distance_to_city_center": 7.0,
+      "school_rating": 8.8
+    },
+    "predicted_price": 360898.08,
+    "currency": "USD",
+    "model_version": null,
+    "created_at": "2026-12-13T11:39:44.878351Z",
+    "label": null
+  },
+  {
+    "id": "aa1f9880c788",
+    "features": {
+      "square_footage": 2200.0,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "year_built": 2010,
+      "lot_size": 9600.0,
+      "distance_to_city_center": 7.0,
+      "school_rating": 8.8
+    },
+    "predicted_price": 357061.29,
+    "currency": "USD",
+    "model_version": null,
+    "created_at": "2026-12-13T11:40:49.593628Z",
+    "label": null
+  },
+  {
+    "id": "88ce7641913d",
+    "features": {
+      "square_footage": 2200.0,
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "year_built": 2008,
+      "lot_size": 9600.0,
+      "distance_to_city_center": 7.0,
+      "school_rating": 8.8
+    },
+    "predicted_price": 360898.08,
+    "currency": "USD",
+    "model_version": null,
+    "created_at": "2026-12-13T12:07:02.721303Z",
+    "label": null
+  }
+]

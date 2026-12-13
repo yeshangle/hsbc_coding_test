@@ -1,0 +1,32 @@
+# 服务配置
+server:
+  port: 8080
+
+spring:
+  application:
+    name: property-market-analysis
+  cache:
+    type: caffeine
+    cache-names: marketSummary, marketSegments, whatIf, priceDistribution
+
+# 模型服务配置（任务一中的回归模型容器）
+model:
+  server:
+    # 模型推理端点
+    url: http://101.43.95.32:8001/price_predict/predict
+    # 连接 / 读取超时（毫秒）
+    connect-timeout-ms: 3000
+    read-timeout-ms: 10000
+
+# 市场分析数据集
+dataset:
+  path: classpath:data/housing.csv
+
+# 缓存策略
+cache:
+  ttl-minutes: 10
+  max-size: 500
+
+# 跨域配置（开发环境允许 Next.js 前端）
+cors:
+  allowed-origins: http://localhost:3000,http://127.0.0.1:3000
