@@ -21,4 +21,4 @@ target/
 .vscode/
 
 # Runtime data
-data/history.json
+history.json
